@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RecipeShare | Home</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">🍲 RecipeShare</div>
+    <input type="text" placeholder="Search delicious recipes...">
+    <nav>
+      <a href="upload.html" class="add-btn">+ Add Recipe</a>
+      <a href="admin.html">👤</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Discover & Share <br> Amazing Recipes</h1>
+    <p>Join thousands of food lovers sharing their favorite recipes. <br>
+       Find your next delicious meal or share your culinary masterpiece.</p>
+
+    <div class="stats">
+      <div><strong>10K+</strong><br>Chefs</div>
+      <div><strong>50K+</strong><br>Recipes</div>
+      <div><strong>4.9⭐</strong><br>Rating</div>
+    </div>
+
+    <div class="cta">
+      <button class="share-btn" onclick="window.location.href='upload.html'">Share Your Recipe</button>
+    </div>
+  </section>
+
+  <!-- Featured Recipes -->
+  <section class="featured">
+    <h2>Featured Recipes</h2>
+    <p>Discover amazing recipes shared by our passionate home cooks & chefs.</p>
+
+    <div class="filters">
+      <button class="active">All Recipes</button>
+      <a href="italian.html" class="category-btn">Italian</a>
+    <a href="desserts.html" class="category-btn">Desserts</a>
+    <a href="seafood.html" class="category-btn">Seafood</a>
+    <a href="vegetarian.html" class="category-btn">Vegetarian</a>
+    <a href="asian.html" class="category-btn">Asian</a>
+    <a href="american.html" class="category-btn">American</a>
+    </div>
+
+    <div class="recipes-grid">
+      <div class="recipe-card">
+        <img src="Classic Pasta Carbonara.jpg" alt="Pasta">
+        <div class="tag">Italian</div>
+        <h3>Classic Pasta Carbonara</h3>
+        <p>Rich Italian pasta with pancetta, eggs & parmesan cheese.</p>
+        <div class="info">
+          <span>25m ⏱</span>
+          <span>4 👥</span>
+          <span>284 ❤</span>
+        </div>
+        <div class="rating">⭐ 4.8</div>
+      </div>
+
+      <div class="recipe-card">
+        <img src="cookies.jpg" alt="Cookies">
+        <div class="tag">Desserts</div>
+        <h3>Chocolate Chip Cookies</h3>
+        <p>Soft and chewy cookies with melted chocolate chips.</p>
+        <div class="info">
+          <span>30m ⏱</span>
+          <span>24 👥</span>
+          <span>412 ❤</span>
+        </div>
+        <div class="rating">⭐ 4.9</div>
+      </div>
+      <!-- Add more recipe cards here -->
+    </div>
+  </section>
+
+  <!-- Community Section -->
+  <section class="community">
+    <h2>Join Our Cooking Community</h2>
+    <div class="community-stats">
+      <div><strong>10,234</strong><br>Active Chefs</div>
+      <div><strong>52,891</strong><br>Shared Recipes</div>
+      <div><strong>189K</strong><br>Recipe Likes</div>
+      <div><strong>4.9⭐</strong><br>Avg Rating</div>
+    </div>
+  </section>
+</body>
+</html>

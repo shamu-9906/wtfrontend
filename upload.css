@@ -1,0 +1,160 @@
+/* General */
+body {
+  font-family: 'Arial', sans-serif;
+  background: #fafafa;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.form-container {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  max-width: 700px;
+  width: 100%;
+}
+
+h1 {
+  text-align: center;
+  color: #d35400;
+}
+.subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* Inputs & Labels */
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #333;
+}
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+textarea {
+  resize: vertical;
+}
+
+/* Row Layout */
+.row {
+  display: flex;
+  gap: 15px;
+}
+.row .field {
+  flex: 1;
+}
+
+/* Upload Box */
+.upload-box {
+  border: 2px dashed #ccc;
+  border-radius: 10px;
+  padding: 30px;
+  text-align: center;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.upload-box:hover {
+  border-color: #d35400;
+}
+.upload-label {
+  color: #777;
+  cursor: pointer;
+}
+.upload-label span {
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+/* Ingredients */
+.ingredients {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+.ingredients input, .ingredients select {
+  flex: 1;
+}
+.add-btn {
+  background: #e67e22;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.add-btn:hover {
+  background: #d35400;
+}
+
+/* Instructions */
+.instructions .step {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 8px;
+}
+.step-num {
+  background: #e67e22;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+.instructions textarea {
+  flex: 1;
+  min-height: 60px;
+}
+
+/* Tags */
+.tags {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+.tags input {
+  flex: 1;
+}
+
+/* Submit */
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  background: #d35400;
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-top: 25px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.submit-btn:hover {
+  background: #b84300;
+}
+.home-btn {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+  padding: 12px;
+  background: #555;
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+.home-btn:hover {
+  background: #333;
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header>
+    <h1>Admin Dashboard</h1>
+    <a href="index.html" class="btn">Home</a>
+  </header>
+
+  <section class="stats">
+    <div class="card">
+      <h3>Total Users</h3>
+      <p class="number">10,234</p>
+      <span class="icon">👤</span>
+    </div>
+    <div class="card">
+      <h3>Total Recipes</h3>
+      <p class="number">52,891</p>
+      <span class="icon">👨‍🍳</span>
+    </div>
+    <div class="card">
+      <h3>Active Today</h3>
+      <p class="number">1,423</p>
+      <span class="icon">📈</span>
+    </div>
+    <div class="card">
+      <h3>Pending Review</h3>
+      <p class="number">47</p>
+      <span class="icon">⚠️</span>
+    </div>
+    <div class="card">
+      <h3>Reports</h3>
+      <p class="number">12</p>
+      <span class="icon">🚨</span>
+    </div>
+  </section>
+
+  <section class="tabs">
+    <button class="tab active" onclick="showTab('pending')">Pending Reviews</button>
+    <button class="tab" onclick="showTab('reported')">Reported Content</button>
+    <button class="tab" onclick="showTab('analytics')">Analytics</button>
+  </section>
+
+  <section id="pending" class="tab-content active">
+    <h2>Recipes Pending Approval</h2>
+    <div class="recipe-card">
+      <p><strong>Spicy Thai Green Curry</strong> <br> by John Chef • 2 hours ago</p>
+      <span class="status pending">Pending</span>
+      <button class="btn review">👁 Review</button>
+      <button class="btn approve">✔ Approve</button>
+      <button class="btn reject">✖ Reject</button>
+    </div>
+    <div class="recipe-card">
+      <p><strong>Homemade Sourdough Bread</strong> <br> by Sarah Baker • 4 hours ago</p>
+      <span class="status pending">Pending</span>
+      <button class="btn review">👁 Review</button>
+      <button class="btn approve">✔ Approve</button>
+      <button class="btn reject">✖ Reject</button>
+    </div>
+    <div class="recipe-card">
+      <p><strong>Classic Beef Wellington</strong> <br> by Chef Mike • 1 day ago</p>
+      <span class="status pending">Pending</span>
+      <button class="btn review">👁 Review</button>
+      <button class="btn approve">✔ Approve</button>
+      <button class="btn reject">✖ Reject</button>
+    </div>
+  </section>
+
+  <section id="reported" class="tab-content">
+    <h2>Reported Content</h2>
+    <p>No reported content available.</p>
+  </section>
+
+  <section id="analytics" class="tab-content">
+    <h2>Analytics</h2>
+    <p>Analytics charts will be shown here (future extension).</p>
+  </section>
+
+  <script src="admin.js"></script>
+</body>
+</html>

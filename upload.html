@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Share Your Recipe</title>
+  <link rel="stylesheet" href="upload.css">
+</head>
+<body>
+  <div class="form-container">
+    <h1>Share Your Recipe</h1>
+    <p class="subtitle">Help others discover amazing dishes by sharing your favorite recipes</p>
+
+    <!-- Recipe Title -->
+    <label for="title">Recipe Title</label>
+    <input type="text" id="title" placeholder="Give your recipe a delicious name...">
+
+    <!-- Description -->
+    <label for="desc">Description</label>
+    <textarea id="desc" rows="3" placeholder="Describe what makes this recipe special..."></textarea>
+
+    <!-- Category + Time + Servings -->
+    <div class="row">
+      <div class="field">
+        <label for="category">Category</label>
+        <select id="category">
+          <option>Select category</option>
+          <option>Italian</option>
+          <option>Desserts</option>
+          <option>Vegetarian</option>
+          <option>Seafood</option>
+          <option>Asian</option>
+          <option>American</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="time">⏱ Cook Time (minutes)</label>
+        <input type="number" id="time" value="30">
+      </div>
+      <div class="field">
+        <label for="servings">👥 Servings</label>
+        <input type="number" id="servings" value="4">
+      </div>
+    </div>
+
+    <!-- Upload Photo -->
+    <label>Recipe Photo</label>
+    <div class="upload-box">
+      <input type="file" id="photo" hidden>
+      <label for="photo" class="upload-label">
+        ⬆ Click to upload or drag and drop <br>
+        <span>PNG, JPG up to 10MB</span>
+      </label>
+    </div>
+
+    <!-- Ingredients -->
+    <label>Ingredients</label>
+    <div class="ingredients">
+      <input type="text" placeholder="Ingredient name">
+      <input type="text" placeholder="Amount">
+      <select>
+        <option>Unit</option>
+        <option>g</option>
+        <option>kg</option>
+        <option>ml</option>
+        <option>cups</option>
+        <option>tbsp</option>
+        <option>tsp</option>
+      </select>
+      <button class="add-btn">+ Add Ingredient</button>
+    </div>
+
+    <!-- Instructions -->
+    <label>Instructions</label>
+    <div class="instructions">
+      <div class="step">
+        <span class="step-num">1</span>
+        <textarea placeholder="Describe this step in detail..."></textarea>
+      </div>
+      <button class="add-btn">+ Add Step</button>
+    </div>
+
+    <!-- Tags -->
+    <label>Tags</label>
+    <div class="tags">
+      <input type="text" placeholder="Add a tag...">
+      <button>Add</button>
+    </div>
+
+    <!-- Submit -->
+    <button class="submit-btn">Share Recipe</button>
+    <a href="index.html" class="home-btn">🏠 Back to Home</a>
+  </div>
+</body>
+</html>
